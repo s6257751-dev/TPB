@@ -13,27 +13,28 @@ local ImageButton = Instance.new("ImageButton")
 
 ScreenGui.Parent = game.Players.LocalPlayer:WaitForChild("PlayerGui")
 ScreenGui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+ScreenGui.ResetOnSpawn = false
 
 Frame.Parent = ScreenGui
-Frame.BackgroundColor3 = Color3.fromRGB(255, 157, 0)
+Frame.BackgroundColor3 = Color3.fromRGB(255, 149, 0)
 Frame.BorderColor3 = Color3.fromRGB(0, 0, 0)
 Frame.BorderSizePixel = 0
-Frame.Position = UDim2.new(0.185289964, 0, 0.247191012, 0)
-Frame.Size = UDim2.new(0, 189, 0, 174)
+Frame.Position = UDim2.new(0.123762399, 0, 0.473490626, 0)
+Frame.Size = UDim2.new(0, 220, 0, 197)
 
 Frame_2.Parent = Frame
 Frame_2.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
 Frame_2.BorderColor3 = Color3.fromRGB(0, 0, 0)
 Frame_2.BorderSizePixel = 0
-Frame_2.Position = UDim2.new(0.0370370373, 0, 0.0402298868, 0)
-Frame_2.Size = UDim2.new(0, 174, 0, 160)
+Frame_2.Position = UDim2.new(0.0363636352, 0, 0.0304568522, 0)
+Frame_2.Size = UDim2.new(0, 205, 0, 184)
 
 TextButton.Parent = Frame_2
-TextButton.BackgroundColor3 = Color3.fromRGB(255, 157, 0)
+TextButton.BackgroundColor3 = Color3.fromRGB(255, 149, 0)
 TextButton.BorderColor3 = Color3.fromRGB(0, 0, 0)
 TextButton.BorderSizePixel = 0
-TextButton.Position = UDim2.new(0.212643683, 0, 0.256249994, 0)
-TextButton.Size = UDim2.new(0, 101, 0, 77)
+TextButton.Position = UDim2.new(0.229268298, 0, 0.271739125, 0)
+TextButton.Size = UDim2.new(0, 111, 0, 79)
 TextButton.Font = Enum.Font.SourceSans
 TextButton.Text = "TP"
 TextButton.TextColor3 = Color3.fromRGB(0, 0, 0)
@@ -46,13 +47,13 @@ ImageButton.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
 ImageButton.BackgroundTransparency = 1.000
 ImageButton.BorderColor3 = Color3.fromRGB(0, 0, 0)
 ImageButton.BorderSizePixel = 0
-ImageButton.Position = UDim2.new(0.0664780736, 0, 0.214731589, 0)
-ImageButton.Size = UDim2.new(0, 100, 0, 100)
+ImageButton.Position = UDim2.new(0.279349357, 0, 0.332084894, 0)
+ImageButton.Size = UDim2.new(0, 115, 0, 113)
 ImageButton.Image = "rbxassetid://129027737518656"
 
 -- Scripts:
 
-local function WVDYQNY_fake_script() -- TextButton.LocalScript 
+local function TVAMSA_fake_script() -- TextButton.LocalScript 
 	local script = Instance.new('LocalScript', TextButton)
 
 	local button = script.Parent
@@ -78,8 +79,8 @@ local function WVDYQNY_fake_script() -- TextButton.LocalScript
 		end
 	end)
 end
-coroutine.wrap(WVDYQNY_fake_script)()
-local function TDEZY_fake_script() -- Frame.LocalScript 
+coroutine.wrap(TVAMSA_fake_script)()
+local function KEAEPL_fake_script() -- Frame.LocalScript 
 	local script = Instance.new('LocalScript', Frame)
 
 	local UIS = game:GetService('UserInputService')
@@ -153,39 +154,8 @@ local function TDEZY_fake_script() -- Frame.LocalScript
 	
 	
 end
-coroutine.wrap(TDEZY_fake_script)()
-local function OHLXST_fake_script() -- ImageButton.LocalScript 
-	local script = Instance.new('LocalScript', ImageButton)
-
-	local button = script.Parent
-	local isOpen = true -- состояние, открыто или закрыто
-	
-	local function toggleGUI()
-		local parentGui = button.Parent
-		if isOpen then
-			-- скрываем все, кроме самой кнопки
-			for _, child in pairs(parentGui:GetChildren()) do
-				if child ~= button and child:IsA("GuiObject") then
-					child.Visible = false
-				end
-			end
-			isOpen = false
-		else
-			-- показываем всё обратно
-			for _, child in pairs(parentGui:GetChildren()) do
-				if child ~= button and child:IsA("GuiObject") then
-					child.Visible = true
-				end
-			end
-			isOpen = true
-		end
-	end
-	
-	-- Используем событие Activated для ImageButton (поддерживает клик)
-	button.Activated:Connect(toggleGUI)
-end
-coroutine.wrap(OHLXST_fake_script)()
-local function FUSMA_fake_script() -- ImageButton.LocalScript 
+coroutine.wrap(KEAEPL_fake_script)()
+local function ZRANR_fake_script() -- ImageButton.LocalScript 
 	local script = Instance.new('LocalScript', ImageButton)
 
 	local UIS = game:GetService('UserInputService')
@@ -259,4 +229,35 @@ local function FUSMA_fake_script() -- ImageButton.LocalScript
 	
 	
 end
-coroutine.wrap(FUSMA_fake_script)()
+coroutine.wrap(ZRANR_fake_script)()
+local function YWFVJR_fake_script() -- ImageButton.LocalScript 
+	local script = Instance.new('LocalScript', ImageButton)
+
+	local button = script.Parent
+	local isOpen = true -- состояние, открыто или закрыто
+	
+	local function toggleGUI()
+		local parentGui = button.Parent
+		if isOpen then
+			-- скрываем все, кроме самой кнопки
+			for _, child in pairs(parentGui:GetChildren()) do
+				if child ~= button and child:IsA("GuiObject") then
+					child.Visible = false
+				end
+			end
+			isOpen = false
+		else
+			-- показываем всё обратно
+			for _, child in pairs(parentGui:GetChildren()) do
+				if child ~= button and child:IsA("GuiObject") then
+					child.Visible = true
+				end
+			end
+			isOpen = true
+		end
+	end
+	
+	-- Используем событие Activated для ImageButton (поддерживает клик)
+	button.Activated:Connect(toggleGUI)
+end
+coroutine.wrap(YWFVJR_fake_script)()
